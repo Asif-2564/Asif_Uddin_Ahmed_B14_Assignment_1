@@ -1,7 +1,7 @@
 /* All tags */
 *{
-    padding:0px;
-    margin:0px;
+    padding:0;
+    margin:0;
 }
 /* common section */
 .button{
@@ -45,6 +45,7 @@ header{
 .header-container{
     display:grid;
     text-align: center;
+    align-items: center;
 }
 .header-text{
     font-size:x-large;
@@ -62,3 +63,40 @@ header{
     font-size: 15px;
 }
 
+/* Meet the speakers Section */
+
+.speakers-text{
+    text-align:center;
+    font-size: 25px;
+    margin:80px auto;
+}
+.speaker-description{
+    display:grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap:30px;
+    max-width: 1200px;
+    margin:0 auto;
+}
+.description{
+    background: #ffffff;
+    border:1px solid #e5e7eb;
+    border-radius: 15px;
+}
+
+.description-content{
+    padding:20px;
+}
+.description-content small{
+    color:#2563EB;
+    margin-top:10px;
+}
+.description-content h3{
+    color:black;
+    margin-top: 10px;
+}
+.description-content p{
+    color:#575757;
+    margin-top:10px;
+}
+
+/*  */
