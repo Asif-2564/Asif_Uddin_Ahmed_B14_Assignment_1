@@ -122,6 +122,7 @@ header{
     background:white;
     display:flex;
     flex-direction:column;
+    
 }
 .pricing-card{
     display:grid;
@@ -133,7 +134,51 @@ header{
     padding: 0 20px;
     
 }
-.card-standard{
-    border:1px solid #e5e7eb;
+/* here I use pseudo element */
+.pricing-card .card .card-header{
+    padding:10px;
 }
+.card-body ul li::marker{  
+    color:#1D4ED8;
+}
+.card-body ul{
+    padding:30px;
+}
+.card-body ul li{
+    padding:10px;
+}
+.pro{
+    color:white;
+    background-color: #0D1B2A;
+    padding:23px;
+}
+.pro button{
+    background-color:#1D4ED8;
+    color:white;
+    border-radius: 12px;
+    height:48px;
+    font-size:15px;
+
+}
+.standard{
+    padding: 27px;
+}
+.standard button{
+    border: 1px solid #1D4ED8 ;
+    color:#1D4ED8;
+    height:45px;
+    border-radius: 12px;
+    font-size: 15px;
+}
+.team{
+    background-color:#E5E7EB
+
+}
+.team button{
+    height:45px;
+    border-radius: 12px;
+    font-size: 15px;
+}
+
+
 
