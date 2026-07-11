@@ -2,6 +2,7 @@
 *{
     padding:0;
     margin:0;
+    font-family: sans-serif;
 }
 /* common section */
 .button{
@@ -99,4 +100,40 @@ header{
     margin-top:10px;
 }
 
-/*  */
+/* Pricing Section */
+
+.pricing-text{
+    text-align: center;
+    margin-top:80px;
+}
+.pricing-text h1{
+    font-size: 36px;
+    margin-top:10px;
+    margin-bottom: 10px;
+}
+.pricing-text small{
+    margin-bottom:20px;
+}
+
+.card{
+    border:1px solid #E5E7EB;
+    border-radius:16px;
+    padding:32px;
+    background:white;
+    display:flex;
+    flex-direction:column;
+}
+.pricing-card{
+    display:grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 25px;
+    max-width:1200px;
+    width:100%;
+    margin:  80px auto;
+    padding: 0 20px;
+    
+}
+.card-standard{
+    border:1px solid #e5e7eb;
+}
+
